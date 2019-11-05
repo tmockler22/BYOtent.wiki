@@ -1,4 +1,5 @@
-{ entities: {  
+{   
+entities: {  
          users: {  
           1: {  
             id: 1,   
@@ -8,7 +9,7 @@
             id: 2,   
             username: "Marcie10"  
              }  
-             },
+             },  
           campsites: {  
           1: {  
             id: 1,   
@@ -34,6 +35,6 @@
             arrival_date: 2019/11/15,   
             depart_date: 2019/11/22 
              }  
-             }
+             } 
 }  
 
