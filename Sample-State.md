@@ -2,7 +2,7 @@
          users: {  
           1: {  
             id: 1,   
-            username: "T_mockler22"  
+            username: "Tristan22"  
              },  
           2: {  
             id: 2,   
@@ -29,9 +29,11 @@
           1: {  
             id: 1,   
             campsite_id: 1,  
-            arrival_date: , 
-            depart_date:  
-             },  
+            camper_id: 1,
+            num_guests: 4,    
+            arrival_date: 2019/11/15,   
+            depart_date: 2019/11/22 
+             }  
              }
 }  
 
