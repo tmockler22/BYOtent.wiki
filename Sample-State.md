@@ -12,9 +12,10 @@
           campsites: {  
           1: {  
             id: 1,   
-            title: ,  
-            description: , 
-            price: 50, 
+            title: Chester Vineyards,  
+            description: "Secluded rustic campsite, on a working 30+ acre "farm", in the 
+                          heart of Michigan's Wine Country.", 
+            price: 50 
              },  
           2: {  
             id: 2,   
@@ -27,16 +28,10 @@
           bookings: {  
           1: {  
             id: 1,   
-            title: ,  
-            description: , 
-            price: 50, 
+            campsite_id: 1,  
+            arrival_date: , 
+            depart_date:  
              },  
-          2: {  
-            id: 2,   
-            title: "Tranquil site, with beautiful views.",  
-            description: "Join us on our property for a peaceful stay, and to get in touch with 
-                         nature.", 
-            price: 40   
-             } 
+             }
 }  
 
