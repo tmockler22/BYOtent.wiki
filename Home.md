@@ -2,5 +2,5 @@ Welcome to the HipCamp clone, ****BYOtent****, wiki!
 
 ### BYOtent Overview
 
-+ [Schema](schema)
++ [Database Schema](database-schema)
 + [Sample State](sample-state)
