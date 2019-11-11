@@ -40,12 +40,33 @@
        bookings: {  
          1: {  
            id: 1,   
-           campsite_id: 1,  
-           camper_id: 1,
+           campsiteId: 1,  
+           camperId: 1,
            num_guests: 4,    
            arrival_date: 2019/11/15,   
            depart_date: 2019/11/22 
             }  
           },
+       reviews: {  
+         1: {  
+           id: 1,
+           body: "Relaxing, great host, clean showers."
+           campsiteId: 1,  
+           authorId: 1,
+           host: 5,
+           bathrooms: 5,
+           check-in: 4,
+           value: 5
+            }  
+          },
+       ui: {
+           loading: true/false
+        },
+       errors: {
+           login: ["Invalid username/password combo!"]
+        },
+       session: {
+           currentUserId: 1
+        }
 } 
 
