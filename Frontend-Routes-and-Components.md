@@ -7,7 +7,7 @@
 
 These routes will be defined in `App`. Their corresponding components will be rendered between `NavBar` and `Footer`. 
 
-* `/` - main path  
+* `/` - splash  
 ---
 * `/login` -SessionForm
 * `/signup` -SessionForm
