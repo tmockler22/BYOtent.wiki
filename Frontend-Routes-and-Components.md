@@ -1,4 +1,4 @@
-## The component hierarchy:
+### The component hierarchy:
 * Root  
   * App 
     * NavBar
