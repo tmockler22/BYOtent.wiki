@@ -23,7 +23,7 @@
 | owner_id     | integer        | not null, indexed, foreign key |
 | max_guests   | integer        | not null, indexed      |
 | daily_rate   | integer        | not null, indexed      |
-| address      | string         | not null,              |
+| address      | string         | not null               |
 | state        | string         | not null, indexed      |
 | zipcode      | string         | not null               |
 | country      | string         | not null, indexed      |
