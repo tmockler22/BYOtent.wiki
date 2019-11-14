@@ -29,11 +29,14 @@
 | state        | string         | not null, indexed      |
 | zipcode      | string         | not null               |
 | country      | string         | not null, indexed      |
+| lat          | float          | not null               |
+| lng          | float          | not null               |
 | pets_allowed | boolean        | not null, default: false |
+| lake_nearby  | boolean        | not null, default: false |
 | fire_pits    | boolean        | not null, default: false |
 | toilets      | boolean        | not null, default: false |
 | showers      | boolean        | not null, default: false |
-| portable_water | boolean        | not null, default: false |
+| portable_water | boolean      | not null, default: false |
 | RV_hookup    | boolean        | not null, default: false |
 | RV_sanitation| boolean        | not null, default: false |
 | picnic_table | boolean        | not null, default: false |
